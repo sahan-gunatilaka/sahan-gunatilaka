@@ -46,4 +46,4 @@ Australian Catholic University | 2020
 
 ## 🤝 Connect with Me
 
-[LinkedIn](www.linkedin.com/in/sahan-gunatilaka)
+[LinkedIn](www.linkedin.com/in/sahan-gunatilaka-6b69561a4)
